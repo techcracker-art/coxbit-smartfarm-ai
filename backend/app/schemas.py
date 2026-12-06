@@ -39,7 +39,7 @@ class FieldOut(FieldCreate):
 
 class ObservationCreate(BaseModel):
     field_id: int
-    symptoms: list[str] = []
+    symptoms: list[str] = Field(default_factory=list)
     notes: str | None = None
     image_reference: str | None = None
 
